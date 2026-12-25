@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Point-Set Topology — Interactive Monograph</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet" />
+<script>
+  window.MathJax = {
+    tex: {
+      inlineMath: [['$', '$'], ['\\(', '\\)']],
+      displayMath: [['$$', '$$'], ['\\[', '\\]']],
+      processEscapes: true,
+      macros: {
+        N: '\\mathbb{N}', Z: '\\mathbb{Z}', Q: '\\mathbb{Q}', R: '\\mathbb{R}', C: '\\mathbb{C}',
+        T: '\\mathcal{T}', B: '\\mathcal{B}', U: '\\mathcal{U}', V: '\\mathcal{V}', F: '\\mathcal{F}', Pow: '\\mathcal{P}',
+        cl: '\\operatorname{cl}', Int: '\\operatorname{int}', bd: '\\operatorname{bd}',
+        diam: '\\operatorname{diam}', dist: '\\operatorname{dist}', id: '\\operatorname{id}',
+        card: ['\\lvert #1 \\rvert', 1], abs: ['\\lvert #1 \\rvert', 1], norm: ['\\lVert #1 \\rVert', 1],
+        set: ['\\{#1\\}', 1], setb: ['\\{\\,#1 : #2\\,\\}', 2],
+        eps: '\\varepsilon', ds: '\\displaystyle', inv: '^{-1}', cont: '\\mathfrak{c}', term: ['\\textbf{#1}', 1]
+      }
+    },
+    chtml: { scale: 1.02, matchFontHeight: true },
+    svg: { fontCache: 'global' }
+  };
+</script>
+<script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+  <meta name="description" content="Topology in Motion — An interactive Point-Set Topology monograph with 13 modules, step-by-step proofs, worked practice solutions, and 123 theorem-linked animations." />
+  <meta property="og:title" content="Topology in Motion — Interactive Point-Set Topology" />
+  <meta property="og:description" content="13 complete modules, detailed step-by-step proofs, 139 worked practice sets, and 123 interactive theorem animations." />
+  <meta property="og:type" content="website" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<aside id="sidebar">
+  <div class="sb-brand">
+    <span class="sb-logo"></span>
+    <a href="#home">Topology in Motion</a>
+  </div>
+  <div class="sb-nav-quick">
+    <a class="qlink" href="#home" data-route="home">Home</a>
+    <a class="qlink" href="#labs" data-route="labs">Proof Animations</a>
+    <a class="qlink" href="#quizzes" data-route="quizzes">Quiz Arena</a>
+    <a class="qlink" href="#index" data-route="index">Index</a>
+    <a class="qlink" href="#videos" data-route="videos">Videos</a>
+    <a class="qlink" href="#refs" data-route="refs">References</a>
+  </div>
+  <div class="sb-scroll" id="sbModules"></div>
+  <div class="sb-foot">
+    <div class="sb-meta"><span>Course Progress</span><strong id="progPct">0%</strong></div>
+    <div class="prog-track"><div class="prog-fill" id="progFill"></div></div>
+    <div class="sb-meta"><span id="visitorCount">1 visit</span><span>IISER Pune (2*1*3*1*)</span></div>
+  </div>
+</aside>
+
+<header id="topbar">
+  <button class="tb-btn" id="menuBtn" aria-label="Toggle sidebar">☰</button>
+  <div id="searchBox">
+    <input id="globalSearch" type="search" placeholder="Search lessons, theorems, definitions… (/)" autocomplete="off" />
+    <div id="searchDrop"></div>
+  </div>
+  <div class="tb-spacer"></div>
+  <button class="tb-btn" id="fontDown" title="Smaller text">A−</button>
+  <button class="tb-btn" id="fontUp" title="Larger text">A+</button>
+  <button class="tb-btn" id="themeBtn">☀ Light</button>
+</header>
+
+<main id="main">
+  <div class="wrap" id="app"></div>
+</main>
+<div class="visitor-badge" id="visitorBadge" title="Discreet visitor counter">
+  <span class="visitor-dot"></span>
+  <span>Visitors: <b id="visitorNum">1</b></span>
+</div>
+<script src="curriculum.js"></script>
+<script src="enrich.js"></script>
+<script src="animations.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
